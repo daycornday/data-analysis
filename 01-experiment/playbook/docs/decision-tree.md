@@ -4,7 +4,7 @@ category: 길잡이
 question: 이 상황에서 어떤 실험이나 분석 방법을 써야 하나?
 related: [power-and-sample-size]
 status: active
-updated: 2026-11-07
+updated: 2026-11-21
 ---
 
 # 방법 고르기
@@ -37,7 +37,7 @@ flowchart TD
 | 순차 검정 | 작성 예정 | |
 | 다중 비교 보정 | [다중 비교 보정](methods/multiple-comparisons.md) | 완료 |
 | 클릭률, 객단가 같은 비율 지표 검정 | [건수 기준 지표와 delta method](methods/delta-method.md) | 완료 |
-| SRM 점검 | 작성 예정 | |
+| SRM 점검 (결과를 보기 전에 항상) | [SRM 점검](methods/srm.md) | 완료 |
 | 클러스터, 지역 실험 | 작성 예정 | |
 | 스위치백 | 작성 예정 | |
 | DID, PSM | 작성 예정 (공개 데이터 실습 포함) | |

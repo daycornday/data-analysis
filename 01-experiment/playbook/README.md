@@ -12,6 +12,7 @@ A/B 테스트를 설계하거나 결과를 볼 때 "몇 명이면 되지?", "p >
 | [z 검정과 t 검정](docs/methods/z-vs-t.md) | 두 그룹 비교에 z와 t 중 무엇을? 표본이 크면 차이가 있나? |
 | [다중 비교 보정](docs/methods/multiple-comparisons.md) | A, B, C 세 그룹은 어떻게 비교하나? 지표를 많이 보면? |
 | [건수 기준 지표와 delta method](docs/methods/delta-method.md) | 클릭률, 객단가처럼 한 유저가 여러 번 행동하는 지표는 어떻게 검정하나? |
+| [SRM 점검](docs/methods/srm.md) | 50:50으로 나눴는데 인원이 다르면? 결과를 봐도 되나? |
 | [방법 고르기](docs/decision-tree.md) | 무작위 배정이 안 되면 무엇을 쓰나? |
 | [실험 설계서](docs/forms/experiment-design.md), [결과 보고서](docs/forms/results-report.md) | 실험 전에 무엇을 고정하고, 결과를 어떻게 보고하나? |
 
@@ -29,11 +30,12 @@ playbook/
 │   │   ├── power-and-sample-size.md
 │   │   ├── z-vs-t.md
 │   │   ├── multiple-comparisons.md
-│   │   └── delta-method.md
+│   │   ├── delta-method.md
+│   │   └── srm.md
 │   ├── forms/                ← 실험 설계서, 결과 보고서 양식
 │   ├── roadmap.md            ← 다음에 쓸 문서와 순서
 │   └── assets/               ← 그림 (스크립트로 다시 생성 가능)
-├── src/playbook/             ← 문서의 식을 옮긴 함수 (표본 크기, 검정력, MDE, 다중 비교, 비율 지표 분산)
+├── src/playbook/             ← 문서의 식을 옮긴 함수 (표본 크기, 검정력, MDE, 다중 비교, 비율 지표 분산, SRM)
 ├── tests/                    ← 문서 예시값과 statsmodels 결과를 함께 맞추는 테스트
 ├── scripts/
 │   ├── make_power_figures.py ← 그림 생성
