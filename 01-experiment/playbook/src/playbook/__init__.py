@@ -6,6 +6,7 @@ from .power import (
     power_given_n,
     sample_size_per_group,
 )
+from .control_wins import compare_slices, diff_with_ci, verdict
 from .delta_method import ratio_delta_var, ratio_ztest, relative_lift_ci
 from .multiple_testing import benjamini_hochberg, bonferroni, holm
 from .srm import cumulative_srm_pvalues, srm_by_segment, srm_test
@@ -32,6 +33,9 @@ __all__ = [
     "srm_test",
     "srm_by_segment",
     "cumulative_srm_pvalues",
+    "diff_with_ci",
+    "verdict",
+    "compare_slices",
     "critical_value",
     "two_proportion_ztest",
     "welch_ttest",

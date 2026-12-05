@@ -196,7 +196,7 @@ flowchart TD
 - [다중 비교 보정](multiple-comparisons.md): 매일, 세그먼트마다 점검할 때 판정선을 엄격하게 두는 이유
 - [건수 기준 지표와 delta method](delta-method.md): 비율 지표의 분모가 그룹 간에 크게 다를 때도 SRM과 같은 순서로 원인을 본다
 - [검정력과 표본 크기](power-and-sample-size.md): SRM으로 다시 실험할 때 기간을 다시 잡는다
-- 대조군이 이겼을 때 (작성 예정): 반대 결과가 나왔을 때도 SRM부터 확인한다
+- [대조군이 이겼을 때](control-wins.md): 반대 결과가 나왔을 때도 SRM부터 확인한다
 - Fabijan, A. 외 (2019). Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners. *KDD 2019*. [doi:10.1145/3292500.3330722](https://doi.org/10.1145/3292500.3330722)
 - Microsoft Experimentation Platform. [Diagnosing Sample Ratio Mismatch in A/B Testing](https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/). 판정선 0.0005와 원인 진단 순서
 - Lindon, M., Malek, A. (2022). Anytime-Valid Inference for Multinomial Count Data. *NeurIPS 2022*. [arXiv:2011.03567](https://arxiv.org/abs/2011.03567). 매일 들여다봐도 되는 순차 SRM 점검
