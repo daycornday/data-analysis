@@ -135,6 +135,6 @@ A, B, C면 비교가 A−B, A−C, B−C 세 개가 된다. 각각 5%로 세 번
 
 - [다중 비교 보정](multiple-comparisons.md)
 - 순차 검정, 중간에 들여다볼 때 (작성 예정)
-- CUPED로 잡음 줄이기 (작성 예정)
+- [CUPED로 잡음 줄이기](cuped.md)
 
 > 그림은 `scripts/make_power_figures.py`로 다시 만들 수 있다. 모든 수치는 가상 시나리오다.

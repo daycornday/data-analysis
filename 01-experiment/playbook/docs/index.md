@@ -4,7 +4,7 @@ category: 길잡이
 question: 이 플레이북으로 무엇에 답할 수 있나?
 related: []
 status: active
-updated: 2026-12-05
+updated: 2026-12-19
 ---
 
 # 실험 플레이북
@@ -27,6 +27,8 @@ A/B 테스트와 인과추론을 실무에서 쓰면서 정리한 판단 기준 
 | p > 0.05인데 실험군이 낮다. 졌다고 말해도 되나? | [대조군이 이겼을 때](methods/control-wins.md) 판단 기준 2 |
 | 한 유저가 여러 번 행동하는데 건수로 검정해도 되나? | [건수 기준 지표와 delta method](methods/delta-method.md) |
 | 클릭률이 4% 올랐다. 신뢰구간은 어떻게 내나? | [건수 기준 지표와 delta method](methods/delta-method.md) 핵심 패턴 |
+| 표본 크기를 계산했더니 기간이 너무 길다 | [CUPED](methods/cuped.md) |
+| 실험 전부터 두 그룹 수준이 달랐던 것 같다 | [CUPED](methods/cuped.md) 핵심 패턴 |
 | 무작위 배정을 못 하는데 효과를 재야 한다 | [방법 고르기](decision-tree.md) |
 
 ## 실험할 때 쓰는 양식

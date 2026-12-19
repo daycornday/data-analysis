@@ -7,6 +7,16 @@ from .power import (
     sample_size_per_group,
 )
 from .control_wins import compare_slices, diff_with_ci, verdict
+from .cuped import (
+    cuped_adjust,
+    cuped_test,
+    cuped_theta,
+    fill_missing_pre,
+    plain_test,
+    regression_adjusted_effect,
+    simulate_pre_post,
+    variance_left,
+)
 from .delta_method import ratio_delta_var, ratio_ztest, relative_lift_ci
 from .multiple_testing import benjamini_hochberg, bonferroni, holm
 from .srm import cumulative_srm_pvalues, srm_by_segment, srm_test
@@ -36,6 +46,14 @@ __all__ = [
     "diff_with_ci",
     "verdict",
     "compare_slices",
+    "cuped_theta",
+    "cuped_adjust",
+    "cuped_test",
+    "plain_test",
+    "variance_left",
+    "fill_missing_pre",
+    "regression_adjusted_effect",
+    "simulate_pre_post",
     "critical_value",
     "two_proportion_ztest",
     "welch_ttest",

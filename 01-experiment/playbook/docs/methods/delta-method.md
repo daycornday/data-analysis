@@ -187,7 +187,7 @@ flowchart TD
 - [검정력과 표본 크기](power-and-sample-size.md): 표본 계산의 n은 배정 단위 수다
 - [z 검정과 t 검정](z-vs-t.md): 분모가 유저면 이 문서의 검정으로 충분하다
 - [다중 비교 보정](multiple-comparisons.md): 비율 지표를 여러 개 같이 볼 때
-- CUPED (작성 예정): 선형화한 유저 단위 값에 그대로 이어 쓴다
+- [CUPED](cuped.md): 선형화한 유저 단위 값에 그대로 이어 쓴다
 - Deng, A., Knoblich, U., Lu, J. (2018). Applying the Delta Method in Metric Analytics: A Practical Guide with Novel Ideas. *KDD 2018*. [arXiv:1803.06336](https://arxiv.org/abs/1803.06336)
 - Deng, A., Lu, J., Litz, J. (2017). Trustworthy Analysis of Online A/B Tests: Pitfalls, Challenges and Solutions. *WSDM 2017*. [doi:10.1145/3018661.3018677](https://doi.org/10.1145/3018661.3018677). 배정 단위와 분석 단위가 다를 때 생기는 문제
 - Kohavi, R., Tang, D., Xu, Y. (2020). *Trustworthy Online Controlled Experiments*. Cambridge University Press. 분산 추정과 비율 지표를 다루는 장
